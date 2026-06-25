@@ -628,8 +628,8 @@ export const ComboBox = React.forwardRef(
         size: { maxHeight: 'var(--iui-menu-max-height)' },
         ...middleware,
       },
-      closeOnOutsideClick: true,
-      interactions: { click: false, focus: true },
+      closeOnOutsideClick: false,
+      interactions: { click: false, focus: false, dismiss: false },
     });
 
     return (
